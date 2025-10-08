@@ -1,0 +1,21 @@
+title,url,description,tags,cluster
+MDN Web Docs,https://developer.mozilla.org,Mozilla's web development documentation,"web,development,reference,docs",Development Resources
+React Documentation,https://react.dev,Official React documentation,"react,javascript,web,framework",Development Resources
+TypeScript Handbook,https://www.typescriptlang.org/docs/,TypeScript language documentation,"typescript,javascript,development",Development Resources
+Next.js Documentation,https://nextjs.org/docs,Next.js framework documentation,"nextjs,react,web,framework",Development Resources
+Tailwind CSS,https://tailwindcss.com,Utility-first CSS framework,"css,tailwind,web,design",Development Resources
+GitHub,https://github.com,Code hosting and collaboration platform,"git,development,hosting",Development Tools
+VS Code,https://code.visualstudio.com,Code editor by Microsoft,"editor,development,microsoft",Development Tools
+Stack Overflow,https://stackoverflow.com,Developer Q&A community,"development,community,qa",Development Resources
+CSS-Tricks,https://css-tricks.com,Web development and CSS tutorials,"css,web,tutorials",Design Resources
+Figma,https://www.figma.com,Collaborative design tool,"design,ui,collaboration",Design Resources
+Unsplash,https://unsplash.com,Free high-quality photos,"photos,resources,free",Design Resources
+Google Fonts,https://fonts.google.com,Free web fonts by Google,"fonts,typography,design",Design Resources
+AWS Console,https://console.aws.amazon.com,Amazon Web Services management,"aws,cloud,hosting",Cloud Services
+Vercel Dashboard,https://vercel.com/dashboard,Vercel deployment platform,"hosting,deployment,nextjs",Cloud Services
+ChatGPT,https://chat.openai.com,AI language model by OpenAI,"ai,tools,writing",AI Tools
+GitHub Copilot,https://github.com/features/copilot,AI code completion tool,"ai,development,coding",AI Tools
+Google Drive,https://drive.google.com,Cloud storage and documents,"storage,cloud,productivity",Productivity
+Notion,https://www.notion.so,All-in-one workspace,"notes,productivity,collaboration",Productivity
+Trello,https://trello.com,Project management tool,"productivity,management,kanban",Productivity
+Spotify,https://open.spotify.com,Music streaming service,"music,entertainment,streaming",Entertainment

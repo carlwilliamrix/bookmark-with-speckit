@@ -1,0 +1,308 @@
+[
+  {
+    "id": "6954c93b-c943-4843-be4f-a22cf3e674e1",
+    "name": "Development Resources",
+    "bookmarks": [
+      {
+        "id": "46206b8c-8765-4261-9ea9-2e2293186177",
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org",
+        "description": "Mozilla's web development documentation",
+        "tags": [
+          "web",
+          "development",
+          "reference",
+          "docs"
+        ],
+        "createdAt": "2025-10-08T12:34:45.770Z",
+        "updatedAt": "2025-10-08T12:34:45.771Z"
+      },
+      {
+        "id": "4b502765-1bc6-4011-bcaf-5e37b2820a03",
+        "title": "React Documentation",
+        "url": "https://react.dev",
+        "description": "Official React documentation",
+        "tags": [
+          "react",
+          "javascript",
+          "web",
+          "framework"
+        ],
+        "createdAt": "2025-10-08T12:34:45.771Z",
+        "updatedAt": "2025-10-08T12:34:45.771Z"
+      },
+      {
+        "id": "d8107a79-6473-4593-921c-f9bd94ac3e90",
+        "title": "TypeScript Handbook",
+        "url": "https://www.typescriptlang.org/docs/",
+        "description": "TypeScript language documentation",
+        "tags": [
+          "typescript",
+          "javascript",
+          "development"
+        ],
+        "createdAt": "2025-10-08T12:34:45.771Z",
+        "updatedAt": "2025-10-08T12:34:45.771Z"
+      },
+      {
+        "id": "eb77a97e-0109-4ae7-8bce-19d5f48cdb52",
+        "title": "Next.js Documentation",
+        "url": "https://nextjs.org/docs",
+        "description": "Next.js framework documentation",
+        "tags": [
+          "nextjs",
+          "react",
+          "web",
+          "framework"
+        ],
+        "createdAt": "2025-10-08T12:34:45.771Z",
+        "updatedAt": "2025-10-08T12:34:45.771Z"
+      },
+      {
+        "id": "60429439-76bd-43a8-97fe-8d46f4b3f54c",
+        "title": "Tailwind CSS",
+        "url": "https://tailwindcss.com",
+        "description": "Utility-first CSS framework",
+        "tags": [
+          "css",
+          "tailwind",
+          "web",
+          "design"
+        ],
+        "createdAt": "2025-10-08T12:34:45.771Z",
+        "updatedAt": "2025-10-08T12:34:45.771Z"
+      },
+      {
+        "id": "db8c05bd-f8e7-4d65-9770-8797734e8d2f",
+        "title": "Stack Overflow",
+        "url": "https://stackoverflow.com",
+        "description": "Developer Q&A community",
+        "tags": [
+          "development",
+          "community",
+          "qa"
+        ],
+        "createdAt": "2025-10-08T12:34:45.771Z",
+        "updatedAt": "2025-10-08T12:34:45.771Z"
+      }
+    ]
+  },
+  {
+    "id": "f043630c-3ffb-4343-994e-d6e8d1646a7a",
+    "name": "Development Tools",
+    "bookmarks": [
+      {
+        "id": "d4722f26-3fe6-4a11-88f3-bfcb8e267d67",
+        "title": "GitHub",
+        "url": "https://github.com",
+        "description": "Code hosting and collaboration platform",
+        "tags": [
+          "git",
+          "development",
+          "hosting"
+        ],
+        "createdAt": "2025-10-08T12:34:45.771Z",
+        "updatedAt": "2025-10-08T12:34:45.771Z"
+      },
+      {
+        "id": "4e548bf7-a6e5-416f-9c7c-f8bcdd3101c7",
+        "title": "VS Code",
+        "url": "https://code.visualstudio.com",
+        "description": "Code editor by Microsoft",
+        "tags": [
+          "editor",
+          "development",
+          "microsoft"
+        ],
+        "createdAt": "2025-10-08T12:34:45.771Z",
+        "updatedAt": "2025-10-08T12:34:45.771Z"
+      }
+    ]
+  },
+  {
+    "id": "bb7bc2f4-5df8-4a2d-95df-1855ebec069c",
+    "name": "Design Resources",
+    "bookmarks": [
+      {
+        "id": "e33fa7bf-2a1e-469f-b580-ac941f649ba7",
+        "title": "CSS-Tricks",
+        "url": "https://css-tricks.com",
+        "description": "Web development and CSS tutorials",
+        "tags": [
+          "css",
+          "web",
+          "tutorials"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      },
+      {
+        "id": "458f5c79-a3ab-47da-b893-f79441bf15a9",
+        "title": "Figma",
+        "url": "https://www.figma.com",
+        "description": "Collaborative design tool",
+        "tags": [
+          "design",
+          "ui",
+          "collaboration"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      },
+      {
+        "id": "b4e151a4-fc59-4ed9-8bd0-f3816e912ff2",
+        "title": "Unsplash",
+        "url": "https://unsplash.com",
+        "description": "Free high-quality photos",
+        "tags": [
+          "photos",
+          "resources",
+          "free"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      },
+      {
+        "id": "bbb2e598-8cbb-45c8-aff5-0eda702007ee",
+        "title": "Google Fonts",
+        "url": "https://fonts.google.com",
+        "description": "Free web fonts by Google",
+        "tags": [
+          "fonts",
+          "typography",
+          "design"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      }
+    ]
+  },
+  {
+    "id": "cacbf4e9-6a20-4830-a301-08a3243e1a7a",
+    "name": "Cloud Services",
+    "bookmarks": [
+      {
+        "id": "a813ff89-4d8e-4572-a838-89005e78e795",
+        "title": "AWS Console",
+        "url": "https://console.aws.amazon.com",
+        "description": "Amazon Web Services management",
+        "tags": [
+          "aws",
+          "cloud",
+          "hosting"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      },
+      {
+        "id": "7e5e86ce-c54e-41b0-87a9-e7319af14fe0",
+        "title": "Vercel Dashboard",
+        "url": "https://vercel.com/dashboard",
+        "description": "Vercel deployment platform",
+        "tags": [
+          "hosting",
+          "deployment",
+          "nextjs"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      }
+    ]
+  },
+  {
+    "id": "8b80c7be-1982-4f5b-b61a-9c6c62da20a3",
+    "name": "AI Tools",
+    "bookmarks": [
+      {
+        "id": "5e6e5eb2-a2c9-4fb5-83dc-4fbecd468524",
+        "title": "ChatGPT",
+        "url": "https://chat.openai.com",
+        "description": "AI language model by OpenAI",
+        "tags": [
+          "ai",
+          "tools",
+          "writing"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      },
+      {
+        "id": "5885d484-4381-484d-b8b6-9c4e5c21bf0a",
+        "title": "GitHub Copilot",
+        "url": "https://github.com/features/copilot",
+        "description": "AI code completion tool",
+        "tags": [
+          "ai",
+          "development",
+          "coding"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      }
+    ]
+  },
+  {
+    "id": "c8a5ba4f-8107-4efb-a238-db869c5e5661",
+    "name": "Productivity",
+    "bookmarks": [
+      {
+        "id": "4ec34c8c-ed5e-4728-8671-98ecc9f042a9",
+        "title": "Google Drive",
+        "url": "https://drive.google.com",
+        "description": "Cloud storage and documents",
+        "tags": [
+          "storage",
+          "cloud",
+          "productivity"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      },
+      {
+        "id": "2ed7f401-de7d-4513-b909-141506b5c5fb",
+        "title": "Notion",
+        "url": "https://www.notion.so",
+        "description": "All-in-one workspace",
+        "tags": [
+          "notes",
+          "productivity",
+          "collaboration"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      },
+      {
+        "id": "5cc90309-81e8-4602-9f10-aa7f8d4e4c19",
+        "title": "Trello",
+        "url": "https://trello.com",
+        "description": "Project management tool",
+        "tags": [
+          "productivity",
+          "management",
+          "kanban"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      }
+    ]
+  },
+  {
+    "id": "7af2cf5e-bcc1-408a-8c48-09493c661f0a",
+    "name": "Entertainment",
+    "bookmarks": [
+      {
+        "id": "74a3ecdd-19d0-4d4e-bb29-8a1a23017bd3",
+        "title": "Spotify",
+        "url": "https://open.spotify.com",
+        "description": "Music streaming service",
+        "tags": [
+          "music",
+          "entertainment",
+          "streaming"
+        ],
+        "createdAt": "2025-10-08T12:34:45.772Z",
+        "updatedAt": "2025-10-08T12:34:45.772Z"
+      }
+    ]
+  }
+]
